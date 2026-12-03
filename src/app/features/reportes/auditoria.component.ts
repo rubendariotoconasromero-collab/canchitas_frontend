@@ -33,7 +33,7 @@ export class AuditoriaComponent {
   readonly selected=signal<AuditEvent|null>(null);readonly branches=signal<Choice[]>([]);readonly page=signal(1);
   branch='';entity='';from=todayInBolivia();to=this.from;size=25;private sequence=0;private applied:Filters={};
   readonly date=displayDate;readonly json=(value:unknown)=>JSON.stringify(value,null,2);
-  readonly entities=['User','Rol','Permiso','Cancha','TarifaCancha','PoliticaReserva','Caja','SesionCaja','MovimientoCaja','PagoReserva','Reporte'].map(value=>({value,label:value}));
+  readonly entities=['User','Rol','Permiso','Cancha','TarifaCancha','PoliticaReserva','Caja','SesionCaja','MovimientoCaja','ReciboPago','PagoReserva','Reserva','Reporte'].map(value=>({value,label:value}));
   constructor(){this.apply();}
   branchOptions(){return this.branches().map(b=>({value:String(b.id),label:b.nombre}));}
   apply(){if(!this.from||!this.to||this.from>this.to){this.error.set('Selecciona un periodo valido.');return;}this.applied={desde:this.from,hasta:this.to};for(const [key,value] of Object.entries({sucursal:this.branch,entidad:this.entity,q:this.query().trim()})){if(value)this.applied[key]=value;}this.load(1);}
