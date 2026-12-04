@@ -1,8 +1,10 @@
 {
-  "entrega": "srm-2026-12-reduccion-1",
+  "entrega": "srm-2026-12-renombrado-1",
   "migraciones_requeridas": {
-    "caja": "0005_recibopago_absorbe_pagoreserva",
-    "catalogo": "0014_contactoweb_unifica_contactos_y_redes",
-    "reservas": "0009_historial_en_auditoria"
+    "users": "0008_renombrar_tablas",
+    "catalogo": "0015_renombrar_tablas",
+    "reservas": "0010_renombrar_tablas",
+    "caja": "0006_renombrar_tablas",
+    "auditoria": "0002_renombrar_tablas"
   }
 }
