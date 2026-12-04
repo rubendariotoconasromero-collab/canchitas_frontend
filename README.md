@@ -7,7 +7,7 @@ Clona ambos repositorios en carpetas `frontend` y `backend` y utiliza versiones
 publicadas de la misma entrega. La guia completa de Windows y MySQL esta en el
 `README.md` del backend.
 
-El archivo `compatibilidad.json` identifica la entrega `srm-2026-10-instalacion-1`.
+El archivo `compatibilidad.json` identifica la entrega `srm-2026-12-reduccion-1`.
 Debe coincidir con el archivo del backend; la comprobacion lo compara cuando
 ambas carpetas estan una al lado de la otra.
 
