@@ -1,9 +1,9 @@
 {
-  "entrega": "srm-2026-12-renombrado-1",
+  "entrega": "srm-2026-12-reserva-unificada-1",
   "migraciones_requeridas": {
     "users": "0008_renombrar_tablas",
     "catalogo": "0015_renombrar_tablas",
-    "reservas": "0010_renombrar_tablas",
+    "reservas": "0011_reserva_absorbe_detalle",
     "caja": "0006_renombrar_tablas",
     "auditoria": "0002_renombrar_tablas"
   }
